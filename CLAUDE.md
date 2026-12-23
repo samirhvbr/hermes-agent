@@ -44,7 +44,7 @@ Sincronizar com o upstream (na `main`):
 
 ```bash
 git fetch upstream
-git merge --ff-only upstream/main     # ou: git rebase upstream/main
+git merge upstream/main     # a normal merge: main has commits of ours, so --ff-only cannot pass
 git push origin main
 ```
 
@@ -69,7 +69,7 @@ For the mental model of the code, see the upstream [AGENTS.md](AGENTS.md).
 `version.md` é a **nossa linha de versão downstream** — o estado do **nosso trabalho de fork**
 (docs, deploy, config, adaptações operacionais). Valor atual: **`0.1.0`**.
 
-> ⚠️ **Não confundir** com a versão do próprio Hermes (`pyproject.toml`, hoje `0.18.2`),
+> ⚠️ **Não confundir** com a versão do próprio Hermes (`pyproject.toml`, hoje `1.0.6`),
 > que é mantida pelo **upstream**. Nossa `version.md` sobe quando **nós** entregamos algo no
 > fork — nunca reflita nela um release da Nous.
 
@@ -115,7 +115,7 @@ Quando a melhoria é para a Nous:
 3. **NÃO** inclua arquivos de fork no PR: `version.md`, `deploy.sh`, `CLAUDE.md`, `.claude/`,
    `.continue/`, `docs/fork/`, `README_br.md`, `SECURITY_GUIDELINES.md`, nem os banners de fork
    em `AGENTS.md`/`README.md` (delimitados por `<!-- FORK-SAMIRHVBR:START/END -->`).
-4. Siga a **[Contribution Rubric](AGENTS.md#contribution-rubric--what-we-want-what-we-dont)** do
+4. Siga a **[Contribution Rubric](AGENTS.md#contribution-rubric)** do
    upstream. Abra o PR contra `NousResearch/hermes-agent`:
    ```bash
    git push origin fix/descricao-curta

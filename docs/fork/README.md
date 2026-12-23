@@ -1,7 +1,7 @@
 # docs/fork — documentação do fork `samirhvbr`
 
 Esta pasta guarda a documentação **do nosso fork** operacional, separada da documentação de
-produto do upstream (que vive no restante de [`docs/`](../) e em
+produto do upstream (que vive em [`apps/docs/`](../../apps/docs/) e em
 [hermes-agent.nousresearch.com/docs](https://hermes-agent.nousresearch.com/docs/)).
 
 Mantemos aqui embaixo para **não colidir** com os arquivos do upstream em `docs/` — assim os

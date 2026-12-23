@@ -84,4 +84,4 @@ ssh -L 9119:localhost:9119 usuario@servidor
 - Rode como **usuário dedicado e sem sudo**; o agente alcança tudo que essa conta alcança.
 - Mantenha o dashboard em `127.0.0.1` e o API server desligado (sem `API_SERVER_KEY`).
 - Detalhes: [SECURITY_GUIDELINES.md](../../SECURITY_GUIDELINES.md) e
-  [docs/security/network-egress-isolation.md](../security/network-egress-isolation.md).
+  [apps/docs/content/en/user-guide/egress/network-isolation.md](../../apps/docs/content/en/user-guide/egress/network-isolation.md).

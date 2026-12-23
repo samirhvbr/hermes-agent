@@ -14,6 +14,31 @@ never rewritten.
 > one.
 
 
+## 0.1.11 - sync the fork with upstream main at a262680b0
+
+Merged upstream `main` at `a262680b0`, of 23/12/2026: 79,727 commits after `6142203bd`, the
+point of 11/07/2026 this fork started from. Hermes goes from `0.18.2` to 2,035 commits past
+its `v1.0.8` tag. It merged clean and no upstream commit was rewritten. The tree differs from
+the upstream in the same 16 files as before.
+
+`deploy.sh` needs no change. `docker-compose.yml` still defines `gateway` and `dashboard` with
+the same commands, and one comment is all that changed in it.
+
+**Back up `~/.hermes` before the next `./deploy.sh`.** On its first start the new image
+migrates `config.yaml` from schema 33 to 61. It keeps its own copy of `config.yaml` and `.env`
+under `~/.hermes/backups/config/`, and of nothing else. `HERMES_SKIP_CONFIG_MIGRATION=1` in
+the container's environment holds the migration back.
+
+The upstream deleted its root `docs/` and its pages now live in `apps/docs/`, so four of our
+files follow: two links in `SECURITY_GUIDELINES.md`, one in `docs/fork/deploy.md` and one in
+`docs/fork/README.md`, and in `CLAUDE.md` the contribution rubric link and the Hermes version.
+
+`CLAUDE.md` also stops telling you to sync with `git merge --ff-only`, or with a rebase. This
+fork's `main` has commits of its own: the first can never succeed, and the second rewrites
+them. A sync comes in as a normal merge (repodocs ADR-023), like this one.
+
+Not tested: the image was not built and nothing was deployed.
+
 ## 0.1.10 - the permission lists follow repodocs: five commands move to ask, seven rules leave deny
 
 `rm -rf` and `curl`/`wget` piped into a shell leave `deny` and now ask for confirmation.

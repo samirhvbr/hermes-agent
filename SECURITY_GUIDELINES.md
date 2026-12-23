@@ -78,7 +78,7 @@ confiável contra isso — a proteção é o isolamento de SO do §2.
   `--host 0.0.0.0 --insecure`.
 - O **API server OpenAI-compatível** do gateway fica **desligado** a menos que você defina
   `API_SERVER_KEY` (auth obrigatória) + `API_SERVER_HOST`. Não exponha em host com IP público
-  sem ler `docs/user-guide/api-server.md` do upstream primeiro.
+  sem ler [apps/docs/content/en/user-guide/features/api-server.md](apps/docs/content/en/user-guide/features/api-server.md) do upstream primeiro.
 - `network_mode: host` no compose: o container compartilha a rede do host — mais um motivo para
   o host ser dedicado e com firewall.
 
@@ -107,4 +107,4 @@ confiável contra isso — a proteção é o isolamento de SO do §2.
 | Entrada | Está tratando web/e-mail/MCP como conteúdo adversário? |
 
 Em dúvida sobre um boundary, releia o **§2 do [SECURITY.md](SECURITY.md)** e
-[docs/security/network-egress-isolation.md](docs/security/network-egress-isolation.md) antes de mudar.
+[apps/docs/content/en/user-guide/egress/network-isolation.md](apps/docs/content/en/user-guide/egress/network-isolation.md) antes de mudar.
